@@ -1,0 +1,1 @@
+# CKG Umum Update Center.
